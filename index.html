@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="index.css" />
+    <title>ReadBooks</title>
+  </head>
+  <body class="h-screen">
+    <main class="h-screen flex">
+      <div class="relative w-1/2 bg-[url('./estante.jpg')]">
+        <div class="aboslute w-full bg-linear-to-b from-[#ffffff5f] to-black h-screen"></div>
+        <h1 class="absolute p-5 py-15 text-8xl text-[#006970] font-bold">ReadBooks</h1>
+      </div>
+      <div>
+        <div class="bg-[#
+        E7E8E9]">
+        <button>Login</button>
+        <button>Criar Conta</button>
+        </div>
+      
+      <h2>Iniciar sessão</h2>
+      <p>Insira seus dados para acessar sua estante</p>
+      <form id="form-login">
+        <div>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" />
+        </div>
+        <div>
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" />
+        </div>
+        <div>
+            <input type="checkbox"/>
+        <label for="">Mantenha-me logado</label>        
+        </div>
+        <a href="/esqueceu-senha">Esqueceu a senha?</a>
+        <button>Entrar</button>
+
+      </form>
+      <p> &copy; Todos os direitos reservados. 2026</p>
+      </div>
+      
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
